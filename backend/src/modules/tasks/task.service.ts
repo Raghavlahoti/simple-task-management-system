@@ -20,7 +20,7 @@ export const getTasks = async (
       userId,
       ...(status && { completed: status === 'completed' }),
       ...(search && {
-        title: { contains: search, mode: 'insensitive' },
+        title: { contains: search }, // ✅ mode removed
       }),
     },
     skip,
@@ -61,4 +61,3 @@ export const toggleTask = async (id: string, userId: string) => {
     data: { completed: !task.completed },
   });
 };
-
