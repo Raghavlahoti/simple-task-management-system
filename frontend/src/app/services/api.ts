@@ -1,4 +1,5 @@
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://task-manager-backend-mep2.onrender.com';
+
 
 export const api = async (
   endpoint: string,
